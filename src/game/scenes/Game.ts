@@ -10,7 +10,7 @@ export class Game extends Scene {
             key: 'Game',
             physics: {
                 arcade: {
-                    gravity: { y: 400 },
+                    gravity: { y: 400, x: 0 },
                     debug: false
                 }
             }
@@ -33,7 +33,7 @@ export class Game extends Scene {
 
         this.physics.add.collider(this.shitsGroup, this.shitsGroup);
 
-        this.chat.onCommand('shit', (tags) => {
+        this.chat.onCommand('shit', (_tags) => {
             this.addNewShit();
         });
     }
